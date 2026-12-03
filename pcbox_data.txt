@@ -1,0 +1,6 @@
+000025Pikachu             Electric  012
+000001Bulbasaur           Grass     005
+000004Charmander          Fire      005
+000007Squirtle            Water     005
+000133Eevee               Normal    010
+000143Snorlax             Normal    045
